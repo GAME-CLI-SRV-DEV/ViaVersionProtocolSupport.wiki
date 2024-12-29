@@ -1,0 +1,9 @@
+```
+0=0x00: KeepAlive=KEEP_ALIVE
+1=0x01=0x02: ClientLogin=LOGIN
+3=0x03: Chat=CHAT
+11=0x0A: Ground=MOVE_PLAYER_POS
+12=0x0B: Move=MOVE_PLAYER_ROT
+13=0x0C: Look=PLAYER_POSITION
+253=0xFC: SERVER_AUTH_DATA=EncryptionResponse
+```
